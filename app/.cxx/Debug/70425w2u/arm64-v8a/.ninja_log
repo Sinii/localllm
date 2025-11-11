@@ -1,0 +1,22 @@
+# ninja log v5
+15	297	7839948072034307	llama/CMakeFiles/ggml.dir/ggml-alloc.c.o	75cce80365013c00
+11	384	7839948072947010	llama/CMakeFiles/ggml.dir/ggml-backend.c.o	26eaa7ee1c34c834
+42	463	7839948073738916	D:/AI/android llm/third_party/llama.cpp-android/common/build-info.cpp	36163c47895804b9
+471	559	7839948074726681	llama/common/CMakeFiles/build_info.dir/build-info.cpp.o	af1b1a31902dd69e
+20	653	7839948075654204	llama/CMakeFiles/ggml.dir/sgemm.cpp.o	b0b04ca5d044728b
+24	1192	7839948080939076	llama/CMakeFiles/ggml.dir/ggml-quants.c.o	c7d51fc60d3fd2a7
+494	1889	7839948087848210	llama/common/CMakeFiles/common.dir/console.cpp.o	fc622481c2f6b5f2
+38	1905	7839948087878220	llama/CMakeFiles/llama.dir/unicode.cpp.o	6175ee91f4f77b57
+1	2092	7839948089845952	llama/CMakeFiles/ggml.dir/ggml.c.o	8ba595ea8016e9a2
+463	2156	7839948090693958	CMakeFiles/llama-android.dir/llama-android.cpp.o	9bee249b5d12a321
+501	2203	7839948091145435	llama/common/CMakeFiles/common.dir/grammar-parser.cpp.o	fce98d907a599186
+485	2486	7839948093947562	llama/common/CMakeFiles/common.dir/sampling.cpp.o	58f824144590ea75
+507	2534	7839948094446373	llama/common/CMakeFiles/common.dir/ngram-cache.cpp.o	d995ed11e5b4bd5f
+519	2567	7839948094790027	llama/common/CMakeFiles/common.dir/train.cpp.o	36199f9a99656a71
+478	5216	7839948120808790	llama/common/CMakeFiles/common.dir/common.cpp.o	4021ba76be5c8b6d
+513	5367	7839948122499922	llama/common/CMakeFiles/common.dir/json-schema-to-grammar.cpp.o	6024b82c4b0390f9
+32	7564	7839948144131200	llama/CMakeFiles/llama.dir/llama.cpp.o	9dfcf1812bc3fb32
+28	9714	7839948166238818	llama/CMakeFiles/llama.dir/unicode-data.cpp.o	7e6c291c807fa1b8
+9714	9791	7839948166950398	llama/libllama.a	4ee64ee2e0b4b4a9
+9791	9860	7839948167679628	llama/common/libcommon.a	398ce8c23f0ce8af
+9860	9970	7839948168679484	D:/AI/android llm/app/build/intermediates/cxx/Debug/70425w2u/obj/arm64-v8a/libllama-android.so	c6585aaf76c8a366

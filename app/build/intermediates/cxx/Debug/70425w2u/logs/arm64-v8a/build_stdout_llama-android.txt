@@ -1,0 +1,2 @@
+ninja: Entering directory `D:\AI\android llm\app\.cxx\Debug\70425w2u\arm64-v8a'
+ninja: no work to do.

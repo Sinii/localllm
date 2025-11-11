@@ -1,0 +1,121 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "llama/libggml_static.a"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"add_compile_options",
+			"add_compile_definitions"
+		],
+		"files" : 
+		[
+			"D:/AI/android llm/third_party/llama.cpp-android/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1182,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 851,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 159,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 376,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 1109,
+				"parent" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "ggml::@031fd043f5a92c3f3526"
+		}
+	],
+	"id" : "ggml_static::@031fd043f5a92c3f3526",
+	"name" : "ggml_static",
+	"nameOnDisk" : "libggml_static.a",
+	"paths" : 
+	{
+		"build" : "llama",
+		"source" : "D:/AI/android llm/third_party/llama.cpp-android"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Object Libraries",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "D:/AI/android llm/app/.cxx/Debug/70425w2u/arm64-v8a/llama/CMakeFiles/ggml.dir/ggml.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "D:/AI/android llm/app/.cxx/Debug/70425w2u/arm64-v8a/llama/CMakeFiles/ggml.dir/ggml-alloc.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "D:/AI/android llm/app/.cxx/Debug/70425w2u/arm64-v8a/llama/CMakeFiles/ggml.dir/ggml-backend.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "D:/AI/android llm/app/.cxx/Debug/70425w2u/arm64-v8a/llama/CMakeFiles/ggml.dir/ggml-quants.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "D:/AI/android llm/app/.cxx/Debug/70425w2u/arm64-v8a/llama/CMakeFiles/ggml.dir/sgemm.cpp.o",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

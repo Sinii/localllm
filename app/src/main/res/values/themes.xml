@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<style name="Theme.LocalLlmChat" parent="Theme.Material3.DayNight.NoActionBar" />
+    <!-- Base application theme. -->
+    <style name="App.Theme"
+        parent="Theme.Material3.DayNight.NoActionBar">        <!-- Customize your theme here. -->
+        <!-- For example, you can define your primary and secondary colors -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+</resources>
+

@@ -1,0 +1,70 @@
+{
+  "buildFiles": [
+    "D:\\AI\\android llm\\app\\src\\main\\cpp\\CMakeLists.txt",
+    "D:\\AI\\android llm\\third_party\\llama.cpp-android\\CMakeLists.txt",
+    "D:\\AI\\android llm\\third_party\\llama.cpp-android\\common\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\lefts\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "D:\\AI\\android llm\\app\\.cxx\\Debug\\70425w2u\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\lefts\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "D:\\AI\\android llm\\app\\.cxx\\Debug\\70425w2u\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "build_info::@aad2977ebe3030e60789": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "build_info"
+    },
+    "common::@aad2977ebe3030e60789": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "common",
+      "output": "D:\\AI\\android llm\\app\\.cxx\\Debug\\70425w2u\\arm64-v8a\\llama\\common\\libcommon.a"
+    },
+    "ggml::@031fd043f5a92c3f3526": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "ggml"
+    },
+    "ggml_static::@031fd043f5a92c3f3526": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "ggml_static",
+      "output": "D:\\AI\\android llm\\app\\.cxx\\Debug\\70425w2u\\arm64-v8a\\llama\\libggml_static.a"
+    },
+    "llama::@031fd043f5a92c3f3526": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "llama",
+      "output": "D:\\AI\\android llm\\app\\.cxx\\Debug\\70425w2u\\arm64-v8a\\llama\\libllama.a"
+    },
+    "llama-android::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "llama-android",
+      "output": "D:\\AI\\android llm\\app\\build\\intermediates\\cxx\\Debug\\70425w2u\\obj\\arm64-v8a\\libllama-android.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "C:\\Users\\lefts\\AppData\\Local\\Android\\Sdk\\ndk\\26.1.10909125\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe",
+      "cppCompilerExecutable": "C:\\Users\\lefts\\AppData\\Local\\Android\\Sdk\\ndk\\26.1.10909125\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

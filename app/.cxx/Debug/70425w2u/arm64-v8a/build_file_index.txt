@@ -1,0 +1,3 @@
+D:\AI\android llm\app\src\main\cpp\CMakeLists.txt
+D:\AI\android llm\third_party\llama.cpp-android\CMakeLists.txt
+D:\AI\android llm\third_party\llama.cpp-android\common\CMakeLists.txt
